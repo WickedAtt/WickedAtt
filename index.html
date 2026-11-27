@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WickedAtt</title>
+  <link rel="icon" href="avatar.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg" id="bg"></div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">WickedAtt</span>
+    <nav class="tabs">
+      <button data-tab="about"><span class="uk">Про мене</span><span class="en">About</span></button>
+      <button data-tab="trains"><span class="uk">Потяги</span><span class="en">Trains</span></button>
+      <button data-tab="hobbies"><span class="uk">Хобі</span><span class="en">Hobbies</span></button>
+      <button data-tab="music"><span class="uk">Музика</span><span class="en">Music</span></button>
+      <button data-tab="games"><span class="uk">Ігри</span><span class="en">Games</span></button>
+      <button data-tab="portfolio"><span class="uk">Портфоліо</span><span class="en">Portfolio</span></button>
+    </nav>
+    <div class="lang">
+      <button data-lang="uk">УКР</button>
+      <button data-lang="en">ENG</button>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="row hero">
+    <div class="panel">
+      <div class="inner profile">
+        <img class="avatar" src="avatar.webp" alt="WickedAtt">
+        <div>
+          <h1>WickedAtt</h1>
+          <p class="sub">
+            <span class="uk">Максим Цьохла. Вчуся на програміста, люблю потяги</span>
+            <span class="en">Maksym Tsokhla. Studying programming, love trains</span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="buttons">
+      <button class="btn" id="copyDiscord">Discord: WickedAtt</button>
+      <a class="btn" href="https://steamcommunity.com/profiles/76561199481910387" target="_blank"><span class="uk">Мій Steam</span><span class="en">My Steam</span></a>
+      <a class="btn" href="https://github.com/WickedAtt" target="_blank"><span class="uk">Мій GitHub</span><span class="en">My GitHub</span></a>
+      <button class="btn" data-tab="about"><span class="uk">Про мене</span><span class="en">About me</span></button>
+      <button class="btn" data-tab="trains"><span class="uk">Потяги</span><span class="en">Trains</span></button>
+      <button class="btn" data-tab="music"><span class="uk">Що я слухаю</span><span class="en">What I listen to</span></button>
+      <button class="btn" data-tab="games"><span class="uk">Улюблені ігри</span><span class="en">Favourite games</span></button>
+      <button class="btn" data-tab="portfolio"><span class="uk">Портфоліо</span><span class="en">Portfolio</span></button>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-about">
+    <div class="row">
+      <div class="panel">
+        <h2><span class="uk">Про мене</span><span class="en">About me</span></h2>
+        <div class="inner">
+          <p class="uk">Привіт, я Максим. Народився в Гребінці, це невелике містечко на Полтавщині. Зараз живу в Норвегії, в Ліллесанді, і вчуся на програміста.</p>
+          <p class="uk">Програмуванням цікавлюся ще з дитинства. Але найбільше я люблю потяги. Мені пощастило побувати в кабінах кількох локомотивів, і хочеться ще.</p>
+          <p class="en">Hi, I'm Maksym. I was born in Hrebinka, a small town in the Poltava region of Ukraine. Now I live in Lillesand, Norway, and I'm studying to become a programmer.</p>
+          <p class="en">I've been into programming since I was a kid. But what I love most is trains. I've been lucky enough to ride in the cabs of a few locomotives, and I want more.</p>
+          <p class="fun-fact">
+            <b><span class="uk">Цікавий факт:</span><span class="en">Fun fact:</span></b>
+            <span class="uk">стиль цього сайту я взяв з оригінального сайту гри <a href="https://factorio.com/" target="_blank">Factorio</a></span>
+            <span class="en">the style of this site is taken from the original website of the game <a href="https://factorio.com/" target="_blank">Factorio</a></span>
+          </p>
+        </div>
+      </div>
+      <div class="panel">
+        <h2><span class="uk">Коротко</span><span class="en">Quick facts</span></h2>
+        <div class="inner">
+          <table class="facts">
+            <tr><td><span class="uk">Ім'я</span><span class="en">Name</span></td>
+                <td><span class="uk">Максим Цьохла</span><span class="en">Maksym Tsokhla</span></td></tr>
+            <tr><td><span class="uk">День народження</span><span class="en">Birthday</span></td>
+                <td><span class="uk">12 вересня</span><span class="en">September 12</span></td></tr>
+            <tr><td><span class="uk">Звідки я</span><span class="en">From</span></td>
+                <td><span class="uk">Гребінка, Полтавська обл., Україна</span><span class="en">Hrebinka, Poltava region, Ukraine</span></td></tr>
+            <tr><td><span class="uk">Де живу</span><span class="en">Lives in</span></td>
+                <td><span class="uk">Ліллесанд, Норвегія</span><span class="en">Lillesand, Norway</span></td></tr>
+            <tr><td><span class="uk">Навчання</span><span class="en">School</span></td>
+                <td><span class="uk">Sam Eyde vgs, VG1, програмування</span><span class="en">Sam Eyde vgs, VG1, programming</span></td></tr>
+            <tr><td><span class="uk">Мови</span><span class="en">Languages</span></td>
+                <td><span class="uk">українська, норвезька, англійська</span><span class="en">Ukrainian, Norwegian, English</span></td></tr>
+            <tr><td><span class="uk">Знак зодіаку</span><span class="en">Zodiac sign</span></td>
+                <td><span class="uk">Діва </span><span class="en">Virgo </span></td></tr>
+            <tr><td><span class="uk">Мій час зараз</span><span class="en">My local time</span></td>
+                <td><span id="my-time">--:--</span> <span class="hours"><span class="uk">(Норвегія)</span><span class="en">(Norway)</span></span></td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Навчання і навички</span><span class="en">Studies and skills</span></h2>
+      <div class="inner">
+        <h3><span class="uk">Мови програмування, які вивчаю</span><span class="en">Programming languages I'm learning</span></h3>
+        <div class="chips">
+          <span class="chip">HTML</span>
+          <span class="chip">Python</span>
+          <span class="chip">C++</span>
+          <span class="chip">JavaScript</span>
+        </div>
+
+        <h3><span class="uk">Технології</span><span class="en">Technology</span></h3>
+        <ul class="list">
+          <li><span class="uk">Програмую на C++ схеми на макетній платі (breadboard)</span><span class="en">Programming circuits on a breadboard with C++</span></li>
+          <li><span class="uk">Вмію налаштувати свій сервер на Windows</span><span class="en">I can set up my own server on Windows</span></li>
+          <li><span class="uk">Скоро: робота з фізичним сервером</span><span class="en">Coming soon: working with a physical server</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Звідки я і де живу</span><span class="en">Where I'm from and where I live</span></h2>
+      <div class="inner">
+        <div class="grid">
+          <a class="card" href="https://uk.wikipedia.org/wiki/Гребінка" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Collage_of_Hrebinka.jpg/500px-Collage_of_Hrebinka.jpg" alt="Гребінка">
+            <div class="name"><span class="uk">Гребінка</span><span class="en">Hrebinka</span>
+              <small><span class="uk">тут я народився</span><span class="en">where I was born</span></small></div>
+          </a>
+          <a class="card" href="https://en.wikipedia.org/wiki/Lillesand" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Lillesandskyline12.jpg/960px-Lillesandskyline12.jpg" alt="Lillesand">
+            <div class="name"><span class="uk">Ліллесанд</span><span class="en">Lillesand</span>
+              <small><span class="uk">тут я живу зараз</span><span class="en">where I live now</span></small></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Трохи цифр</span><span class="en">Some numbers</span></h2>
+      <div class="inner">
+        <div class="stats">
+          <div class="stat"><b id="st-games">0</b><span class="uk">ігор у Steam</span><span class="en">games on Steam</span></div>
+          <div class="stat"><b id="st-hours">0</b><span class="uk">годин в іграх</span><span class="en">hours in games</span></div>
+          <div class="stat"><b>5</b><span class="uk">кабін потягів</span><span class="en">train cabs visited</span></div>
+          <div class="stat"><b>7</b><span class="uk">років танців</span><span class="en">years of dancing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-trains">
+    <div class="panel">
+      <h2><span class="uk">Потяги</span><span class="en">Trains</span></h2>
+      <div class="inner">
+        <h3><span class="uk">Був у кабінах</span><span class="en">Cabs I've been in</span></h3>
+        <div class="grid">
+          <a class="card" href="https://uk.wikipedia.org/wiki/ВЛ80" target="_blank">
+            <img src="img/vl80.png" alt="ВЛ-80">
+            <div class="name">ВЛ-80<small><span class="uk">електровоз</span><span class="en">electric locomotive</span></small></div>
+          </a>
+          <a class="card" href="https://uk.wikipedia.org/wiki/ЧМЕ3" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%A7%D0%9C%D0%AD3-2908%2C_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0%2C_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%BD_%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_-_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA-%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9_%28Trainpix_138895%29.jpg/500px-thumbnail.jpg" alt="ЧМЕ-3">
+            <div class="name">ЧМЕ-3<small><span class="uk">маневровий тепловоз</span><span class="en">shunting diesel</span></small></div>
+          </a>
+          <a class="card" href="https://uk.wikipedia.org/wiki/ЕПЛ9Т" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/EPL9T-003.jpg/500px-EPL9T-003.jpg" alt="ЕПЛ9Т">
+            <div class="name">ЕПЛ9Т<small><span class="uk">електропоїзд</span><span class="en">electric train</span></small></div>
+          </a>
+          <a class="card" href="https://uk.wikipedia.org/wiki/ДР1" target="_blank">
+            <img src="img/dr1a.webp" alt="ДР1А">
+            <div class="name">ДР1А<small><span class="uk">дизель-поїзд</span><span class="en">diesel train</span></small></div>
+          </a>
+          <a class="card" href="https://uk.wikipedia.org/wiki/2ТЕ116" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2TE116-1155.jpg/500px-2TE116-1155.jpg" alt="2ТЕ116">
+            <div class="name">2ТЕ116<small><span class="uk">магістральний тепловоз</span><span class="en">mainline diesel</span></small></div>
+          </a>
+        </div>
+
+        <h3><span class="uk">Мрія: побувати в кабінах цих потягів</span><span class="en">Dream: ride in the cabs of these</span></h3>
+        <div class="grid">
+          <a class="card dream" href="https://en.wikipedia.org/wiki/British_Rail_Class_800" target="_blank">
+            <img src="img/class800.webp" alt="Class 800">
+            <div class="name">Class 800<small><span class="uk">Велика Британія</span><span class="en">United Kingdom</span></small></div>
+          </a>
+          <a class="card dream" href="https://en.wikipedia.org/wiki/British_Rail_Class_801" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Class_801_Azuma_EMU_-_LNER_801214.jpg/500px-Class_801_Azuma_EMU_-_LNER_801214.jpg" alt="Class 801">
+            <div class="name">Class 801<small><span class="uk">Велика Британія</span><span class="en">United Kingdom</span></small></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-hobbies">
+    <div class="panel">
+      <h2><span class="uk">Хобі</span><span class="en">Hobbies</span></h2>
+      <div class="inner">
+        <ul class="list">
+          <li><span class="uk">Граю на скрипці</span><span class="en">Playing the violin</span></li>
+          <li><span class="uk">Вчуся малювати: на графічному планшеті і олівцями на папері</span><span class="en">Learning to draw, both on a drawing tablet and with pencils on paper</span></li>
+          <li><span class="uk">7 років ходив на танці</span><span class="en">Did dancing for 7 years</span></li>
+          <li><span class="uk">Програмування</span><span class="en">Programming</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Чим я користуюсь</span><span class="en">Tools I use</span></h2>
+      <div class="inner">
+        <div class="grid wide">
+          <a class="card" href="https://godotengine.org/" target="_blank">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404790/c729c37f6f294e20b5873a560a58e5164ab35a04/header.jpg" alt="Godot Engine">
+            <div class="name">Godot Engine<small><span class="uk">рушій для створення ігор</span><span class="en">game engine</span></small></div>
+          </a>
+          <a class="card" href="https://www.blender.org/" target="_blank">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/365670/fbedd6412dcde3dc204536a601d7145576808888/header.jpg" alt="Blender">
+            <div class="name">Blender<small><span class="uk">3D-моделювання</span><span class="en">3D modelling</span></small></div>
+          </a>
+          <a class="card" href="https://obsproject.com/" target="_blank">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1905180/header.jpg" alt="OBS Studio">
+            <div class="name">OBS Studio<small><span class="uk">запис екрана</span><span class="en">screen recording</span></small></div>
+          </a>
+          <a class="card" href="https://store.steampowered.com/app/431960/" target="_blank">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg" alt="Wallpaper Engine">
+            <div class="name">Wallpaper Engine<small><span class="uk">живі шпалери</span><span class="en">live wallpapers</span></small></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-music">
+    <div class="panel">
+      <h2><span class="uk">Послухати</span><span class="en">Listen</span></h2>
+      <div class="inner">
+        <div class="volume">
+          <button id="vol-icon" title="Без звуку / Mute"></button>
+          <span class="uk">Гучність</span><span class="en">Volume</span>
+          <input type="range" id="volume" min="0" max="100" value="25">
+          <span id="vol-val">25%</span>
+        </div>
+        <div class="players" id="players"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Кого я слухаю</span><span class="en">Artists I listen to</span></h2>
+      <div class="inner">
+        <div class="grid">
+          <div class="card square">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/BaWN.jpg/330px-BaWN.jpg" alt="BaWN">
+            <div class="name">BaWN</div>
+            <div class="music-links">
+              <a class="spotify" href="https://open.spotify.com/search/BaWN/artists" target="_blank">Spotify</a>
+              <a class="ytm" href="https://music.youtube.com/search?q=BaWN" target="_blank">YT Music</a>
+            </div>
+          </div>
+          <div class="card square">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/SadSvit%2C_2022.jpg/330px-SadSvit%2C_2022.jpg" alt="SadSvit" class="photo-top">
+            <div class="name">SadSvit</div>
+            <div class="music-links">
+              <a class="spotify" href="https://open.spotify.com/search/SadSvit/artists" target="_blank">Spotify</a>
+              <a class="ytm" href="https://music.youtube.com/search?q=SadSvit" target="_blank">YT Music</a>
+            </div>
+          </div>
+          <div class="card square">
+            <img src="https://cdn-images.dzcdn.net/images/cover/8a7e53fa16e185eccafbff9b2b1c1244/500x500-000000-80-0-0.jpg" alt="Do Sliz">
+            <div class="name">Do Sliz</div>
+            <div class="music-links">
+              <a class="spotify" href="https://open.spotify.com/search/Do%20Sliz/artists" target="_blank">Spotify</a>
+              <a class="ytm" href="https://music.youtube.com/search?q=Do%20Sliz" target="_blank">YT Music</a>
+            </div>
+          </div>
+          <div class="card square">
+            <img src="https://cdn-images.dzcdn.net/images/cover/d7f597d2cdf2e572f205e4f9289703d2/500x500-000000-80-0-0.jpg" alt="Пан Парасоля">
+            <div class="name"><span class="uk">Пан Парасоля</span><span class="en">Pan Parasolia</span></div>
+            <div class="music-links">
+              <a class="spotify" href="https://open.spotify.com/search/%D0%9F%D0%B0%D0%BD%20%D0%9F%D0%B0%D1%80%D0%B0%D1%81%D0%BE%D0%BB%D1%8F/artists" target="_blank">Spotify</a>
+              <a class="ytm" href="https://music.youtube.com/search?q=%D0%9F%D0%B0%D0%BD%20%D0%9F%D0%B0%D1%80%D0%B0%D1%81%D0%BE%D0%BB%D1%8F" target="_blank">YT Music</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-portfolio">
+    <div class="panel">
+      <h2><span class="uk">Портфоліо</span><span class="en">Portfolio</span></h2>
+      <div class="inner">
+        <div class="project">
+          <div class="project-logo">S</div>
+          <div class="project-body">
+            <h3 class="project-title">Steamotion</h3>
+            <p class="uk">Мій сайт-крамниця ігор у стилі Steam. Можна шукати ігри, відкривати сторінку гри з розробником, датою виходу, рецензіями й системними вимогами, дивитися графік історії цін і знижок. Ціни показуються в гривнях, кронах або доларах.</p>
+            <p class="en">My Steam-style game store website. You can search for games, open a game page with the developer, release date, reviews and system requirements, and see a price and discount history chart. Prices can be shown in hryvnias, Norwegian kroner or US dollars.</p>
+            <div class="chips">
+              <span class="chip">JavaScript</span>
+              <span class="chip">CSS</span>
+              <span class="chip">HTML</span>
+            </div>
+            <div class="project-links">
+              <a class="btn" href="https://wickedatt.github.io/Steamotion/" target="_blank"><span class="uk">Відкрити сайт</span><span class="en">Open website</span></a>
+              <a class="btn" href="https://github.com/WickedAtt/Steamotion" target="_blank"><span class="uk">Код на GitHub</span><span class="en">Code on GitHub</span></a>
+            </div>
+          </div>
+        </div>
+        <p class="note">
+          <span class="uk">Більше моїх проєктів — на <a href="https://github.com/WickedAtt" target="_blank">GitHub</a>.</span>
+          <span class="en">More of my projects are on <a href="https://github.com/WickedAtt" target="_blank">GitHub</a>.</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab" id="tab-games">
+    <div class="panel fav">
+      <h2>★ <span class="uk">Улюблена серія — Devil May Cry</span><span class="en">Favourite series — Devil May Cry</span></h2>
+      <div class="inner">
+        <div class="fav-grid">
+          <a class="card big" href="https://store.steampowered.com/app/601150/" target="_blank">
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg" alt="Devil May Cry 5">
+            <div class="name">Devil May Cry 5<small><span class="uk">моя улюблена</span><span class="en">my favourite</span></small></div>
+          </a>
+          <a class="card" href="https://store.steampowered.com/app/631510/" target="_blank">
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/631510/header.jpg" alt="Devil May Cry HD Collection">
+            <div class="name">Devil May Cry HD Collection<small>DMC 1, 2, 3</small></div>
+          </a>
+          <a class="card" href="https://store.steampowered.com/app/329050/" target="_blank">
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329050/header.jpg" alt="Devil May Cry 4 Special Edition">
+            <div class="name">Devil May Cry 4 Special Edition</div>
+          </a>
+          <a class="card" href="https://store.steampowered.com/app/220440/" target="_blank">
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220440/header.jpg" alt="DmC: Devil May Cry">
+            <div class="name">DmC: Devil May Cry</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2><span class="uk">Мої ігри в Steam</span><span class="en">My Steam games</span></h2>
+      <div class="inner">
+        <div class="subtabs">
+          <button data-cat="recent" class="active"><span class="uk">Зараз граю</span><span class="en">Playing now</span> <b id="n-recent"></b></button>
+          <button data-cat="top"><span class="uk">Найбільше годин</span><span class="en">Most played</span> <b id="n-top"></b></button>
+          <button data-cat="all"><span class="uk">Усі ігри</span><span class="en">All games</span> <b id="n-all"></b></button>
+          <input type="search" id="game-search" placeholder="Пошук гри…" hidden>
+        </div>
+        <div class="grid wide" id="games-list"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/games.js"></script>
+<script src="js/player.js"></script>
+<script src="js/background.js"></script>
+</body>
+</html>
